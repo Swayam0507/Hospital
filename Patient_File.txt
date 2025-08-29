@@ -1,0 +1,30 @@
+=============== PATIENT TABLE ===================
+| ID   | Name           | Disease        | Age  |
+-------------------------------------------------
+| 1    | Rohit Sharma   | Hypertension     | 45   |
+
+| 2    | Ananya Gupta   | Skin Allergy     | 30   |
+
+| 3    | Suresh Patel   | Arthritis        | 55   |
+
+| 4    | Kavya Iyer     | Common Cold      | 5    |
+
+| 5    | Neha Mehta     | Migraine         | 38   |
+
+| 6    | Amit Singh     | Parkinson's      | 60   |
+
+| 7    | Divya Nair     | Asthma           | 28   |
+
+| 8    | Karan Malhotra | Diabetes Type 2  | 50   |
+
+| 9    | Priya Desai    | Thyroid          | 34   |
+
+| 10   | Rahul Khanna   | Back Pain        | 42   |
+
+| 11   | Krish Bhuva    | Fever            | 19   |
+
+| 12   | Swayam         | Cold             | 19   |
+
+| 13   | Dirva Dhameliya | Head Ache        | 19   |
+
+-------------------------------------------------
